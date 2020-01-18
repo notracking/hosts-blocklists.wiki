@@ -1,4 +1,4 @@
-## Install dnscrypt-proxy
+## How to install using dnscrypt-proxy
 
  - Download the combined dnscrypt-proxy blacklist
 ```
