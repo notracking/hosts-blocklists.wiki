@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Installation](Install-dnsmasq)
+- [Installation](https://github.com/notracking/hosts-blocklists/wiki)
   - [dnsmasq](Install-dnsmasq)
   - [dnscrypt-proxy](Install-dnscrypt-proxy)
   - [pi-hole](Install-pi-hole)
