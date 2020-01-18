@@ -1,0 +1,5 @@
+- [Home](Home)
+- [Installation](Install-dnsmasq)
+  - [dnsmasq](Install-dnsmasq)
+  - [dnscrypt-proxy](Install-dnscrypt-proxy)
+  - [pi-hole](Install-pi-hole)
