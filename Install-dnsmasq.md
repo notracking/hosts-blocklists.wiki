@@ -1,4 +1,4 @@
-## Installation for dnsmasq
+## How to install using dnsmasq
 It's important to use both `domains.txt` and `hostnames.txt` simultaneously in dnsmasq to get full coverage!
 
  - Download the following two files (or use a daily cronjob to do it automatically)
