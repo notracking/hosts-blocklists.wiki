@@ -4,5 +4,6 @@ Please not that this variant of the [Notracking blocklist](https://github.com/no
 
 ### Install
  - Add the following url to your filterlists
-
-`https://raw.githubusercontent.com/notracking/hosts-blocklists/master/adblock/adblock.txt`
+```
+https://raw.githubusercontent.com/notracking/hosts-blocklists/master/adblock/adblock.txt
+```
