@@ -2,4 +2,5 @@
 - [Installation](https://github.com/notracking/hosts-blocklists/wiki)
   - [dnsmasq](Install-dnsmasq)
   - [dnscrypt-proxy](Install-dnscrypt-proxy)
+  - [adblockplus](Install-AdblockPlus])
   - [pi-hole](Install-pi-hole)
