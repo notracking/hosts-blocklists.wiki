@@ -6,7 +6,7 @@ In case you can do without a web-interface, it is strongly recommended to switch
 ## How to install using Pi-hole
 In order to use the dnsmasq domain capabilities you should add your own `.conf` file in `/etc/dnsmasq.d/`. This way you can still use the notracking blocklists within Pi-hole. 
 
-Please note that it is required to update the notracking lists automatically by using an external [daily cronjob](https://github.com/notracking/hosts-blocklists#automatic-update-and-whitelist-script) (instructions inside). It's also recommended to remove all default Pi-hole lists, since these are already included in our list in a more efficient manner.
+Please note that it is required to update the notracking lists automatically by using an external [daily cronjob](https://github.com/notracking/hosts-blocklists-scripts/raw/master/notracking_update) (instructions inside). It's also recommended to remove all default Pi-hole lists, since these are already included in our list in a more efficient manner.
 
  - Add (and edit) the following lines to `/etc/dnsmasq.d/99-notracking-lists.conf`
 ```
@@ -15,4 +15,4 @@ addn-hosts=/path/to/hostnames.txt
 ```
  - Remove the default Pi-hole lists in `/etc/pihole/adlists.list`
  - Update Pi-hole `pihole -g`
- - Add a [daily cronjob](https://github.com/notracking/hosts-blocklists#automatic-update-and-whitelist-script) to automatically update
+ - Add a [daily cronjob](https://github.com/notracking/hosts-blocklists-scripts/raw/master/notracking_update) to automatically update
