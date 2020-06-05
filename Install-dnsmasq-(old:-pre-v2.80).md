@@ -1,5 +1,5 @@
 ## How to install using dnsmasq
-This is for dnsmasq versions below v2.80, newer versions should use [this](https://github.com/notracking/hosts-blocklists/raw/master/dnsmasq/dnsmasq.blacklist.txt) version of the list.
+This is for dnsmasq versions below v2.80. For later versions you should follow these [instructions](https://github.com/notracking/hosts-blocklists/wiki/Install-dnsmasq).
 
 It's important to use both `domains.txt` and `hostnames.txt` simultaneously in dnsmasq to get full coverage!
 
