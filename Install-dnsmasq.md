@@ -4,7 +4,7 @@
 ```
 https://github.com/notracking/hosts-blocklists/raw/master/dnsmasq/dnsmasq.blacklist.txt
 ```
- - Add the following lines to your dnsmasq.conf
+ - Add the following line to your dnsmasq.conf
 ```
 conf-file=/path/to/dnsmasq.blacklist.txt
 ```
